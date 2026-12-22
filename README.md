@@ -1,1 +1,1 @@
- <img src="Untitled38_20261222103305.png" width="120.7%">
+ <img src="Untitled42_20261222134658.png" width="120.7%">
