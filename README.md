@@ -12,4 +12,4 @@
  <img src="https://file.garden/ade0uRrc7hT3IuzM/IMG_1912.gif" width="180" alt="Alt text">
   </a>
 
-
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&letterSpacing=1&pause=1000&color=C4D7EAF7&width=435&lines=%F0%9D%98%A0%F0%9D%98%B0%F0%9D%98%B6'%F0%9D%98%AD%F0%9D%98%AD+%F0%9D%98%B5%F0%9D%98%A6%F0%9D%98%AD%F0%9D%98%AD+%F0%9D%98%AE%F0%9D%98%A6%2C+%F0%9D%98%B8%F0%9D%98%B0%F0%9D%98%AF'%F0%9D%98%B5+%F0%9D%98%BA%F0%9D%98%B0%F0%9D%98%B6.%E1%90%A3;%F0%9D%98%90%F0%9D%98%A7+%F0%9D%98%BA%F0%9D%98%B0%F0%9D%98%B6+%F0%9D%98%B5%F0%9D%98%A6%F0%9D%98%AD%F0%9D%98%AD+%F0%9D%98%AE%F0%9D%98%A6+%F0%9D%98%B5%F0%9D%98%B0%2C+%F0%9D%98%90+%F0%9D%98%A4%F0%9D%98%A2%F0%9D%98%AF+%F0%9D%98%A5%F0%9D%98%B0+%F0%9D%98%A2%F0%9D%98%AF%F0%9D%98%BA%F0%9D%98%B5%F0%9D%98%A9%F0%9D%98%AA%F0%9D%98%AF%F0%9D%98%A8." alt="Typing SVG" /></a>
