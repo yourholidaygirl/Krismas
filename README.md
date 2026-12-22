@@ -1,6 +1,4 @@
 <div align=center>
- 
-<img src=“IMG_1915.gif”>
 
  <br>
  <br>
