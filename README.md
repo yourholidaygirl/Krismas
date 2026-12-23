@@ -22,7 +22,9 @@
 
 <a href="https://file.garden/ade0uRrc7hT3IuzM/IMG_1912.gif"> 
  <img src="https://file.garden/ade0uRrc7hT3IuzM/IMG_1912.gif" width="190" alt="Alt text">
-    <img src=IMG_2007.png width=6%>
+    
+ <img src=IMG_2007.png width=6%>
+    
   </a>
 <br>
 <br>
