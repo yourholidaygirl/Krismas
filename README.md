@@ -20,10 +20,9 @@
   
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&letterSpacing=1&pause=1000&color=C4D7EAF7&width=435&lines=%E2%80%9C%F0%9D%98%A0%F0%9D%98%B0%F0%9D%98%B6'%F0%9D%98%AD%F0%9D%98%AD+%F0%9D%98%B5%F0%9D%98%A6%F0%9D%98%AD%F0%9D%98%AD+%F0%9D%98%AE%F0%9D%98%A6%2C+%F0%9D%98%B8%F0%9D%98%B0%F0%9D%98%AF'%F0%9D%98%B5+%F0%9D%98%BA%F0%9D%98%B0%F0%9D%98%B6.%E1%90%A3.+.+.%E2%80%9D;%E2%80%9C%F0%9D%98%90%F0%9D%98%A7+%F0%9D%98%BA%F0%9D%98%B0%F0%9D%98%B6+%F0%9D%98%B5%F0%9D%98%A6%F0%9D%98%AD%F0%9D%98%AD+%F0%9D%98%AE%F0%9D%98%A6+%F0%9D%98%B5%F0%9D%98%B0%2C+%F0%9D%98%90+%F0%9D%98%A4%F0%9D%98%A2%F0%9D%98%AF+%F0%9D%98%A5%F0%9D%98%B0+%F0%9D%98%A2%F0%9D%98%AF%F0%9D%98%BA%F0%9D%98%B5%F0%9D%98%A9%F0%9D%98%AA%F0%9D%98%AF%F0%9D%98%A8.%E2%80%9D" alt="Typing SVG" /></a>
 
-<a href="https://file.garden/ade0uRrc7hT3IuzM/IMG_1912.gif"> 
- <img src="https://file.garden/ade0uRrc7hT3IuzM/IMG_1912.gif" width="190" alt="Alt text">
-    
- <img src=IMG_2007.png width=6%>
+ <img src=Untitled50_20261223215019.png width=8%>
+ <img src=IMG_1912.gif width="165">  
+ <img src=IMG_2007.png width=8%>
     
   </a>
 <br>
