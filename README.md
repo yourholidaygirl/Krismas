@@ -28,4 +28,4 @@
 <img src=IMG_1973.gif>
 <br>
 <br>
-<img src=Untitled49_20261223193301.png>
+<img src=IMG_2007.png width=70%>
