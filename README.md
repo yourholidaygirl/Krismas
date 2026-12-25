@@ -32,9 +32,12 @@
 <br>
 <img src=Untitled84_20261225185647.png>
 
-<p align=left> <a href=https://yourholidaydeer.atabook.org/>新𝘣𝘰𝘰𝘬ᶻ 𝗓 𐰁 </a> </p>
+<p align=left> <a href=https://yourholidaydeer.atabook.org/>新𝘣𝘰𝘰𝘬⋆.˚ </a> </p>
  
 <p align="right">
-<a href=https://yourholidaydeer.atabook.org/>𝘱𝘳𝘯𝘴.𝘤𝘤͙͘͡★’ </a> </p>
+<a href=https://yourholidaydeer.atabook.org/>𝘱𝘳𝘯𝘴.𝘤𝘤˖ ݁♬.’𝄞 </a> </p>
+
+<a href=https://yourholidaydeer.straw.page/>𝘚𝘵𝘳𝘢𝘸𝘱𝘢𝘨𝘦 ୨ৎ </a>
+
 
 <div align=center>
