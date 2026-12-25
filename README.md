@@ -30,4 +30,11 @@
 <img src=IMG_1973.gif>
 <br>
 <br>
+<img src=Untitled84_20261225185647.png>
 
+<p align=left> <a href=https://yourholidaydeer.atabook.org/>新𝘣𝘰𝘰𝘬ᶻ 𝗓 𐰁 </a> </p>
+ 
+<p align="right">
+<a href=https://yourholidaydeer.atabook.org/>𝘱𝘳𝘯𝘴.𝘤𝘤͙͘͡★’ </a> </p>
+
+<div align=center>
